@@ -1,0 +1,322 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\MINH TRI\\Desktop\\winform \u0111\u1ED3 \u00E1n q\\DoAn1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{107C043F-64F1-4EB6-A3FD-432794C33FBD}|DoAn1\\DoAn1.csproj|C:\\Users\\MINH TRI\\Desktop\\winform \u0111\u1ED3 \u00E1n q\\DoAn1\\doan1\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{107C043F-64F1-4EB6-A3FD-432794C33FBD}|DoAn1\\DoAn1.csproj|solutionrelative:doan1\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{107C043F-64F1-4EB6-A3FD-432794C33FBD}|DoAn1\\DoAn1.csproj|c:\\users\\minh tri\\desktop\\winform \u0111\u1ED3 \u00E1n q\\doan1\\doan1\\adminform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{107C043F-64F1-4EB6-A3FD-432794C33FBD}|DoAn1\\DoAn1.csproj|solutionrelative:doan1\\adminform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{107C043F-64F1-4EB6-A3FD-432794C33FBD}|DoAn1\\DoAn1.csproj|c:\\users\\minh tri\\desktop\\winform \u0111\u1ED3 \u00E1n q\\doan1\\doan1\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{107C043F-64F1-4EB6-A3FD-432794C33FBD}|DoAn1\\DoAn1.csproj|solutionrelative:doan1\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{107C043F-64F1-4EB6-A3FD-432794C33FBD}|DoAn1\\DoAn1.csproj|c:\\users\\minh tri\\desktop\\winform \u0111\u1ED3 \u00E1n q\\doan1\\doan1\\nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{107C043F-64F1-4EB6-A3FD-432794C33FBD}|DoAn1\\DoAn1.csproj|solutionrelative:doan1\\nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{107C043F-64F1-4EB6-A3FD-432794C33FBD}|DoAn1\\DoAn1.csproj|C:\\Users\\MINH TRI\\Desktop\\winform \u0111\u1ED3 \u00E1n q\\DoAn1\\doan1\\nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{107C043F-64F1-4EB6-A3FD-432794C33FBD}|DoAn1\\DoAn1.csproj|solutionrelative:doan1\\nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{107C043F-64F1-4EB6-A3FD-432794C33FBD}|DoAn1\\DoAn1.csproj|c:\\users\\minh tri\\desktop\\winform \u0111\u1ED3 \u00E1n q\\doan1\\doan1\\frminthe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{107C043F-64F1-4EB6-A3FD-432794C33FBD}|DoAn1\\DoAn1.csproj|solutionrelative:doan1\\frminthe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{107C043F-64F1-4EB6-A3FD-432794C33FBD}|DoAn1\\DoAn1.csproj|c:\\users\\minh tri\\desktop\\winform \u0111\u1ED3 \u00E1n q\\doan1\\doan1\\formhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{107C043F-64F1-4EB6-A3FD-432794C33FBD}|DoAn1\\DoAn1.csproj|solutionrelative:doan1\\formhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{107C043F-64F1-4EB6-A3FD-432794C33FBD}|DoAn1\\DoAn1.csproj|c:\\users\\minh tri\\desktop\\winform \u0111\u1ED3 \u00E1n q\\doan1\\doan1\\capmoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{107C043F-64F1-4EB6-A3FD-432794C33FBD}|DoAn1\\DoAn1.csproj|solutionrelative:doan1\\capmoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{107C043F-64F1-4EB6-A3FD-432794C33FBD}|DoAn1\\DoAn1.csproj|C:\\Users\\MINH TRI\\Desktop\\winform \u0111\u1ED3 \u00E1n q\\DoAn1\\doan1\\frmxuatexcel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{107C043F-64F1-4EB6-A3FD-432794C33FBD}|DoAn1\\DoAn1.csproj|solutionrelative:doan1\\frmxuatexcel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{107C043F-64F1-4EB6-A3FD-432794C33FBD}|DoAn1\\DoAn1.csproj|c:\\users\\minh tri\\desktop\\winform \u0111\u1ED3 \u00E1n q\\doan1\\doan1\\formhoadon.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{107C043F-64F1-4EB6-A3FD-432794C33FBD}|DoAn1\\DoAn1.csproj|solutionrelative:doan1\\formhoadon.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{107C043F-64F1-4EB6-A3FD-432794C33FBD}|DoAn1\\DoAn1.csproj|c:\\users\\minh tri\\desktop\\winform \u0111\u1ED3 \u00E1n q\\doan1\\doan1\\connection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{107C043F-64F1-4EB6-A3FD-432794C33FBD}|DoAn1\\DoAn1.csproj|solutionrelative:doan1\\connection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{107C043F-64F1-4EB6-A3FD-432794C33FBD}|DoAn1\\DoAn1.csproj|c:\\users\\minh tri\\desktop\\winform \u0111\u1ED3 \u00E1n q\\doan1\\doan1\\frmxuatexcel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{107C043F-64F1-4EB6-A3FD-432794C33FBD}|DoAn1\\DoAn1.csproj|solutionrelative:doan1\\frmxuatexcel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{107C043F-64F1-4EB6-A3FD-432794C33FBD}|DoAn1\\DoAn1.csproj|c:\\users\\minh tri\\desktop\\winform \u0111\u1ED3 \u00E1n q\\doan1\\doan1\\frmxuatexcel.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{107C043F-64F1-4EB6-A3FD-432794C33FBD}|DoAn1\\DoAn1.csproj|solutionrelative:doan1\\frmxuatexcel.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{107C043F-64F1-4EB6-A3FD-432794C33FBD}|DoAn1\\DoAn1.csproj|C:\\Users\\MINH TRI\\Desktop\\winform \u0111\u1ED3 \u00E1n q\\DoAn1\\doan1\\capmoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{107C043F-64F1-4EB6-A3FD-432794C33FBD}|DoAn1\\DoAn1.csproj|solutionrelative:doan1\\capmoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{107C043F-64F1-4EB6-A3FD-432794C33FBD}|DoAn1\\DoAn1.csproj|c:\\users\\minh tri\\desktop\\winform \u0111\u1ED3 \u00E1n q\\doan1\\doan1\\capmoi.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{107C043F-64F1-4EB6-A3FD-432794C33FBD}|DoAn1\\DoAn1.csproj|solutionrelative:doan1\\capmoi.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{107C043F-64F1-4EB6-A3FD-432794C33FBD}|DoAn1\\DoAn1.csproj|c:\\users\\minh tri\\desktop\\winform \u0111\u1ED3 \u00E1n q\\doan1\\doan1\\frminthe.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{107C043F-64F1-4EB6-A3FD-432794C33FBD}|DoAn1\\DoAn1.csproj|solutionrelative:doan1\\frminthe.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{107C043F-64F1-4EB6-A3FD-432794C33FBD}|DoAn1\\DoAn1.csproj|c:\\users\\minh tri\\desktop\\winform \u0111\u1ED3 \u00E1n q\\doan1\\doan1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{107C043F-64F1-4EB6-A3FD-432794C33FBD}|DoAn1\\DoAn1.csproj|solutionrelative:doan1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{107C043F-64F1-4EB6-A3FD-432794C33FBD}|DoAn1\\DoAn1.csproj|c:\\users\\minh tri\\desktop\\winform \u0111\u1ED3 \u00E1n q\\doan1\\doan1\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{107C043F-64F1-4EB6-A3FD-432794C33FBD}|DoAn1\\DoAn1.csproj|solutionrelative:doan1\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "adminform.cs",
+              "DocumentMoniker": "C:\\Users\\MINH TRI\\Desktop\\winform \u0111\u1ED3 \u00E1n q\\DoAn1\\DoAn1\\adminform.cs",
+              "RelativeDocumentMoniker": "DoAn1\\adminform.cs",
+              "ToolTip": "C:\\Users\\MINH TRI\\Desktop\\winform \u0111\u1ED3 \u00E1n q\\DoAn1\\DoAn1\\adminform.cs",
+              "RelativeToolTip": "DoAn1\\adminform.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAjwO0AAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T13:43:35.58Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NhanVien.cs",
+              "DocumentMoniker": "C:\\Users\\MINH TRI\\Desktop\\winform \u0111\u1ED3 \u00E1n q\\DoAn1\\DoAn1\\NhanVien.cs",
+              "RelativeDocumentMoniker": "DoAn1\\NhanVien.cs",
+              "ToolTip": "C:\\Users\\MINH TRI\\Desktop\\winform \u0111\u1ED3 \u00E1n q\\DoAn1\\DoAn1\\NhanVien.cs",
+              "RelativeToolTip": "DoAn1\\NhanVien.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAzwJIAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T09:42:40.897Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormHoaDon.cs",
+              "DocumentMoniker": "C:\\Users\\MINH TRI\\Desktop\\winform \u0111\u1ED3 \u00E1n q\\DoAn1\\DoAn1\\FormHoaDon.cs",
+              "RelativeDocumentMoniker": "DoAn1\\FormHoaDon.cs",
+              "ToolTip": "C:\\Users\\MINH TRI\\Desktop\\winform \u0111\u1ED3 \u00E1n q\\DoAn1\\DoAn1\\FormHoaDon.cs",
+              "RelativeToolTip": "DoAn1\\FormHoaDon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T07:16:23.413Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CapMoi.cs",
+              "DocumentMoniker": "C:\\Users\\MINH TRI\\Desktop\\winform \u0111\u1ED3 \u00E1n q\\DoAn1\\DoAn1\\CapMoi.cs",
+              "RelativeDocumentMoniker": "DoAn1\\CapMoi.cs",
+              "ToolTip": "C:\\Users\\MINH TRI\\Desktop\\winform \u0111\u1ED3 \u00E1n q\\DoAn1\\DoAn1\\CapMoi.cs",
+              "RelativeToolTip": "DoAn1\\CapMoi.cs",
+              "ViewState": "AgIAAI0AAAAAAAAAAAAYwEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T10:07:42.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frmXuatExcel.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\MINH TRI\\Desktop\\winform \u0111\u1ED3 \u00E1n q\\DoAn1\\DoAn1\\frmXuatExcel.cs",
+              "RelativeDocumentMoniker": "DoAn1\\frmXuatExcel.cs",
+              "ToolTip": "C:\\Users\\MINH TRI\\Desktop\\winform \u0111\u1ED3 \u00E1n q\\DoAn1\\DoAn1\\frmXuatExcel.cs [Design]",
+              "RelativeToolTip": "DoAn1\\frmXuatExcel.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T18:56:04.39Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "adminform.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\MINH TRI\\Desktop\\winform \u0111\u1ED3 \u00E1n q\\DoAn1\\DoAn1\\adminform.cs",
+              "RelativeDocumentMoniker": "DoAn1\\adminform.cs",
+              "ToolTip": "C:\\Users\\MINH TRI\\Desktop\\winform \u0111\u1ED3 \u00E1n q\\DoAn1\\DoAn1\\adminform.cs [Design]",
+              "RelativeToolTip": "DoAn1\\adminform.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T15:36:58.174Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "adminform.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\MINH TRI\\Desktop\\winform \u0111\u1ED3 \u00E1n q\\DoAn1\\DoAn1\\adminform.Designer.cs",
+              "RelativeDocumentMoniker": "DoAn1\\adminform.Designer.cs",
+              "ToolTip": "C:\\Users\\MINH TRI\\Desktop\\winform \u0111\u1ED3 \u00E1n q\\DoAn1\\DoAn1\\adminform.Designer.cs",
+              "RelativeToolTip": "DoAn1\\adminform.Designer.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwCAAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T15:37:15.877Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmInThe.cs",
+              "DocumentMoniker": "C:\\Users\\MINH TRI\\Desktop\\winform \u0111\u1ED3 \u00E1n q\\DoAn1\\DoAn1\\frmInThe.cs",
+              "RelativeDocumentMoniker": "DoAn1\\frmInThe.cs",
+              "ToolTip": "C:\\Users\\MINH TRI\\Desktop\\winform \u0111\u1ED3 \u00E1n q\\DoAn1\\DoAn1\\frmInThe.cs",
+              "RelativeToolTip": "DoAn1\\frmInThe.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAADsAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T09:49:42.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "NhanVien.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\MINH TRI\\Desktop\\winform \u0111\u1ED3 \u00E1n q\\DoAn1\\DoAn1\\NhanVien.cs",
+              "RelativeDocumentMoniker": "DoAn1\\NhanVien.cs",
+              "ToolTip": "C:\\Users\\MINH TRI\\Desktop\\winform \u0111\u1ED3 \u00E1n q\\DoAn1\\DoAn1\\NhanVien.cs [Design]",
+              "RelativeToolTip": "DoAn1\\NhanVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T06:30:56.714Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FormHoaDon.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\MINH TRI\\Desktop\\winform \u0111\u1ED3 \u00E1n q\\DoAn1\\DoAn1\\FormHoaDon.Designer.cs",
+              "RelativeDocumentMoniker": "DoAn1\\FormHoaDon.Designer.cs",
+              "ToolTip": "C:\\Users\\MINH TRI\\Desktop\\winform \u0111\u1ED3 \u00E1n q\\DoAn1\\DoAn1\\FormHoaDon.Designer.cs",
+              "RelativeToolTip": "DoAn1\\FormHoaDon.Designer.cs",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAYwL8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T07:15:15.534Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Connection.cs",
+              "DocumentMoniker": "C:\\Users\\MINH TRI\\Desktop\\winform \u0111\u1ED3 \u00E1n q\\DoAn1\\DoAn1\\Connection.cs",
+              "RelativeDocumentMoniker": "DoAn1\\Connection.cs",
+              "ToolTip": "C:\\Users\\MINH TRI\\Desktop\\winform \u0111\u1ED3 \u00E1n q\\DoAn1\\DoAn1\\Connection.cs",
+              "RelativeToolTip": "DoAn1\\Connection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T09:37:30.355Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "frmXuatExcel.cs",
+              "DocumentMoniker": "C:\\Users\\MINH TRI\\Desktop\\winform \u0111\u1ED3 \u00E1n q\\DoAn1\\DoAn1\\frmXuatExcel.cs",
+              "RelativeDocumentMoniker": "DoAn1\\frmXuatExcel.cs",
+              "ToolTip": "C:\\Users\\MINH TRI\\Desktop\\winform \u0111\u1ED3 \u00E1n q\\DoAn1\\DoAn1\\frmXuatExcel.cs",
+              "RelativeToolTip": "DoAn1\\frmXuatExcel.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAkwHsAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T18:56:37.551Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "frmXuatExcel.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\MINH TRI\\Desktop\\winform \u0111\u1ED3 \u00E1n q\\DoAn1\\DoAn1\\frmXuatExcel.Designer.cs",
+              "RelativeDocumentMoniker": "DoAn1\\frmXuatExcel.Designer.cs",
+              "ToolTip": "C:\\Users\\MINH TRI\\Desktop\\winform \u0111\u1ED3 \u00E1n q\\DoAn1\\DoAn1\\frmXuatExcel.Designer.cs",
+              "RelativeToolTip": "DoAn1\\frmXuatExcel.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T18:56:09.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CapMoi.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\MINH TRI\\Desktop\\winform \u0111\u1ED3 \u00E1n q\\DoAn1\\DoAn1\\CapMoi.cs",
+              "RelativeDocumentMoniker": "DoAn1\\CapMoi.cs",
+              "ToolTip": "C:\\Users\\MINH TRI\\Desktop\\winform \u0111\u1ED3 \u00E1n q\\DoAn1\\DoAn1\\CapMoi.cs [Design]",
+              "RelativeToolTip": "DoAn1\\CapMoi.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T10:03:34.973Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CapMoi.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\MINH TRI\\Desktop\\winform \u0111\u1ED3 \u00E1n q\\DoAn1\\DoAn1\\CapMoi.Designer.cs",
+              "RelativeDocumentMoniker": "DoAn1\\CapMoi.Designer.cs",
+              "ToolTip": "C:\\Users\\MINH TRI\\Desktop\\winform \u0111\u1ED3 \u00E1n q\\DoAn1\\DoAn1\\CapMoi.Designer.cs",
+              "RelativeToolTip": "DoAn1\\CapMoi.Designer.cs",
+              "ViewState": "AgIAAAUBAAAAAAAAAAAuwEMBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T10:03:39.013Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\MINH TRI\\Desktop\\winform \u0111\u1ED3 \u00E1n q\\DoAn1\\DoAn1\\Program.cs",
+              "RelativeDocumentMoniker": "DoAn1\\Program.cs",
+              "ToolTip": "C:\\Users\\MINH TRI\\Desktop\\winform \u0111\u1ED3 \u00E1n q\\DoAn1\\DoAn1\\Program.cs",
+              "RelativeToolTip": "DoAn1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T09:44:12.969Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "frmInThe.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\MINH TRI\\Desktop\\winform \u0111\u1ED3 \u00E1n q\\DoAn1\\DoAn1\\frmInThe.Designer.cs",
+              "RelativeDocumentMoniker": "DoAn1\\frmInThe.Designer.cs",
+              "ToolTip": "C:\\Users\\MINH TRI\\Desktop\\winform \u0111\u1ED3 \u00E1n q\\DoAn1\\DoAn1\\frmInThe.Designer.cs",
+              "RelativeToolTip": "DoAn1\\frmInThe.Designer.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAuwAcBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T09:49:29.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\MINH TRI\\Desktop\\winform \u0111\u1ED3 \u00E1n q\\DoAn1\\DoAn1\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "DoAn1\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\MINH TRI\\Desktop\\winform \u0111\u1ED3 \u00E1n q\\DoAn1\\DoAn1\\Form1.Designer.cs",
+              "RelativeToolTip": "DoAn1\\Form1.Designer.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAuwMUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T09:36:15.432Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
